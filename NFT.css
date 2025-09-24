@@ -1,0 +1,135 @@
+body {
+  background-color: hsl(217, 54%, 11%);
+}
+
+.main {
+  margin: auto;
+  margin-top: 60px;
+  height: 70vh;
+  width: 22vw;
+  background-color: hsl(216, 50%, 16%);
+  border-radius: 18px;
+}
+
+.equilibrium {
+  padding: 20px;
+  height: 230px;
+  width: 240px;
+  border-radius: 25px;
+  transition: filter 0.3s ease-in-out;
+}
+
+.equilibrium:hover {
+  filter: hue-rotate(350deg);
+}
+h2 {
+  font-family: outfit;
+  color: hsl(0, 0%, 100%);
+  margin-top: 2px;
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+.motor {
+  color: hsl(215, 51%, 70%);
+  font-family: outfit;
+  font-size: 15px;
+  margin-left: 20px;
+  margin-right: 5px;
+  opacity: 0.8;
+}
+
+.idea:hover {
+  color: hsl(178, 100%, 50%);
+  cursor: pointer;
+}
+
+hr {
+  width: 18.3vw;
+  position: absolute;
+  top: 442px;
+  border-color: hsla(215, 58%, 74%, 0.803);
+  left: 0;
+  right: 0;
+}
+
+.tab {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 9vw;
+  height: 15px;
+  /* border:2px solid red; */
+}
+
+.tab img {
+  width: 10px;
+  height: 16px;
+  margin-left: 20px;
+}
+
+.ETH {
+  font-family: outfit;
+  color: hsl(178, 100%, 50%);
+  margin-left: 5px;
+  margin-top: -1px;
+}
+
+.clock {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  width: 9vw;
+  height: 15px;
+  margin-left: 141px;
+  margin-top: -13px;
+  /* border:2px solid red; */
+}
+
+.clock img {
+  width: 15px;
+  height: 15px;
+  margin-top: -1px;
+  margin-right: 4px;
+}
+.day {
+  font-family: outfit;
+  font-size: 13px;
+  color: hsl(215, 51%, 70%);
+  margin-top: -2px;
+}
+
+.avatar {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  width: 22vw;
+  gap: 10px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.avatar img {
+  width: 25px;
+  height: 25px;
+  border: 1.5px solid white;
+  border-radius: 100%;
+  margin-top: 5px;
+}
+
+.text {
+  font-family: outfit;
+  color: hsl(215, 51%, 70%);
+  font-size: 13px;
+}
+
+.author {
+  font-family: outfit;
+  color: hsl(0, 0%, 100%);
+  font-size: 13px;
+}
+
+.author:hover {
+  color: hsl(178, 100%, 50%);
+  cursor: pointer;
+}
